@@ -1,5 +1,7 @@
 # Iowa-Liquor-Sales-Market-Share-2012-2015-
 
+![imagealt](https://github.com/nancycoronel/Iowa-Liquor-Sales-Market-Share-2012-2015-/blob/main/width_800.png?raw=true)
+
 I analyzed the Iowa liquor sales dataset from 2012 to 2015 to evaluate which vendors are losing the most sales market share compared to competitors and identify if adjusting prices could help. This analysis focused on sales, volume, vendors and categories to identify which vendors lost the most share of sales compared to those who gained the most to determine if prices were the ultimate driver of increased share of sales. The state of Iowa has encountered a total of 1,048,575 invoice lines with 1,048,507 unique invoice lines with the average $14.00 retail price across 2012-2015. The state of Iowa Liquor sales data spans through many dimensions and metrics including sales, volume(L), price, vendors and categories.
 
 Reporting to the State of Iowa, an in depth analysis was conducted to evaluate Iowa worst performing vendors liquor sales share compared to competitors and determine if prices should be adjusted to help market share based from 2012 to 2015 sales, volume(L), price, vendors, category and items. This comprehensive review provides insights that The Iowa Alcoholic Beverages Division and vendors themselves can utilize to make comprehensive decisions to determine if price adjustments would optimize sales share for Iowa Liquor Vendors. The key insights and recommendations focus on the following areas.
