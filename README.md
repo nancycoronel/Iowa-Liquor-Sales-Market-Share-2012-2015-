@@ -13,7 +13,7 @@ The key insights and recommendations focus on the following areas.
 2. Volume Share– Investigating the percentage of total Iowa liquor volume held by each vendor and categories to identify which vendors are losing volume share compared to prior years.
 3. Price Change- Analyze which categories had high price changes among vendors to evaluate whether those changes are linked to lower sales share. 
 
-Targeted SQL queries regarding various business questions can be found here [02_Deep_Analysis.sql](02_Deep_Analysis.sq.
+Targeted SQL queries regarding various business questions can be found here [02_Deep_Analysis.sql](02_Deep_Analysis.sql)
 An interactive Tableau dashboard used to report and explore closure trends can be found here [Interactive Dashboard](https://public.tableau.com/app/profile/nancy.coronel/viz/WhatHappenedtoOurTopVendorUncoveringDeclineInSalesInAThrivingIowaLiquorMarket-NancyCoronel/Dashboard1.)
 Data Structure & Initial Checks Dataset Structure and ERD (Entity Relationship Diagram).
 
