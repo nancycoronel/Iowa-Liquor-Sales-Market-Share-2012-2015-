@@ -21,16 +21,15 @@ The database structure consists of one table. The Iowa Liquor Sales table holds 
 
 A description of the table is as follows: 
 
-<img width="259" height="543" alt="Untitled" src="https://github.com/user-attachments/assets/1ab1bb51-5184-43d1-9b77-4ba7d704ea64" />
-
+<img width="259" height="543" alt="Untitled" src="https://github.com/user-attachments/assets/460b214f-0ce7-4493-b926-ecfcba2d737e" />
 
 # Executive Summary
 Overview of Findings
 After identifying that Wilson Daniels Ltd is the vendor that lost the most sales market from 2012 to 2015 from 2.06% to 0.82% a -1.24 pts drop. We also see that Sazerac Co is the top vendor with the highest increase in sales market of 2.18 pts. An analysis of vendor performance from 2012 to 2015 revealed that Wilson Daniels Ltd experienced the largest decline in total market share, dropping 1.24 percentage points (from 2.06% to 0.82%). While also seeing, Sazerac Co emerged as the top-performing vendor, leading the market with a 2.18 percentage point increase in market share. A deeper look into the Straight Rye Whiskies category reveals that pricing strategy alone does not dictate market performance. For example, Wilson Daniels implemented a modest price increase of $1.10, yet suffered the sharpest product-level declines across all vendors—losing 15.74 points in market share and 16.33% in volume share. Meanwhile, Sazerac Co successfully doubled its price by $2.64 while expanding its market share by 0.84 points and volume share by 0.75%. Retail price positioning also fails to explain this difference in performance; within the same category, Wilson Daniels’ product averages a $36.19 retail price, closely matching Sazerac Co at $37.15. This suggests consumer demand is driven by factors beyond base pricing, such as brand equity or distribution networks. The following sections will explore these additional contributing factors and highlight key opportunity areas for improvement. An overview page from the Iowa Liquor Sales dashboard is displayed below, and further visual examples are included throughout the report. The entire interactive dashboard can be accessed here [Interactive Dashboard](https://public.tableau.com/app/profile/nancy.coronel/viz/WhatHappenedtoOurTopVendorUncoveringDeclineInSalesInAThrivingIowaLiquorMarket-NancyCoronel/Dashboard1.)
 
-<img width="1182" height="403" alt="image" src="https://github.com/user-attachments/assets/cf03357b-1e57-43b3-b295-702d622dda51" />
+<img width="1193" height="260" alt="best and worst vendor" src="https://github.com/user-attachments/assets/b3f85b24-a89a-4ee6-8685-257d09ca8dda" />
 
-<img width="857" height="403" alt="Iowa liquor" src="https://github.com/user-attachments/assets/e285f5b7-1b98-4f3a-8f88-ca18bb36fd6f" />
+<img width="857" height="403" alt="Iowa liquor" src="https://github.com/user-attachments/assets/47b50560-334e-4651-a172-227bb626d3cc" />
 
 # Insights Deep Dive
 ### Sales Share Performance
