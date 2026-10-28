@@ -1,4 +1,4 @@
-# Iowa-Liquor-Sales-Market-Share-2012-2015-
+# Iowa Liquor Sales Market Share 2012-2015
 
 ![imagealt](https://github.com/nancycoronel/Iowa-Liquor-Sales-Market-Share-2012-2015-/blob/main/width_800.png?raw=true)
 
