@@ -76,3 +76,11 @@ Based on the uncovered insights, here are actionable points that the state of Io
 3. Diversify Wilson Daniels beyond Straight Rye. Misc Imported Cordials & Liqueurs grew despite a $1.74 price increase to $34.41, which suggests room to build product lines that are less price-sensitive.
 4. Sazerac: keep the premium pricing on Straight Rye:  It’s gaining share, but keep a continuous eye on volume so the trade-off does not risk volume.
 5. Sazerac: confirm Whiskey Liqueur growth is profitable.  Share rose 31.5 pts on a $0.10 price increase, so check margins.
+
+# Limitations:
+
+1: No cause shown. The data shows share and price moved together, not that price caused the change.
+
+2: Only two years compared (2012 vs. 2015). One comparison can’t show a trend.
+
+3: No profit or cost data, so you can’t say whether a price change would pay off.
