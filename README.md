@@ -15,7 +15,8 @@ The key insights and recommendations focus on the following areas.
 
 Targeted SQL queries regarding various business questions can be found here [Deep_Analysis](02_Deep_Analysis.sql)
 An interactive Tableau dashboard used to report and explore closure trends can be found here [Interactive Dashboard](https://public.tableau.com/app/profile/nancy.coronel/viz/WhatHappenedtoOurTopVendorUncoveringDeclineInSalesInAThrivingIowaLiquorMarket-NancyCoronel/Dashboard1.)
-Data Structure & Initial Checks Dataset Structure and ERD (Entity Relationship Diagram).
+
+# Data Structure & Initial Checks Dataset Structure and ERD (Entity Relationship Diagram).
 
 The database structure consists of one table. The Iowa Liquor Sales table holds 1,048,575 rows, of which 1,048,507 have a unique invoice number. The remaining 68 rows have no invoice number.
 
