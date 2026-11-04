@@ -28,9 +28,9 @@ A description of the table is as follows:
 Overview of Findings
 After identifying that Wilson Daniels Ltd experienced the largest decline in total market share, dropping 1.24 percentage points (from 2.06% to 0.82%). We also see, Sazerac Co emerged as the top performing vendor, leading the market with a 2.18 percentage point increase in market share. Digging deeper into their most common category sold, Straight Rye Whiskies reveals that pricing reduction strategy alone does not dictate market performance. For example, Wilson Daniels implemented a modest price increase of $1.10 yet suffered the sharpest product level decline across all vendors—losing 15.74 points in market share and 16.33% in volume share. Meanwhile, Sazerac Co successfully doubled its price by $2.64 while expanding its market share by 0.84 points and volume share by 0.75%. Retail price positioning also fails to explain this difference in performance, Wilson Daniels’ Straight Rye Whiskies averages a $36.19 retail price, closely matching Sazerac Co at $37.15. This suggests consumer demand is driven by factors beyond base pricing and its changes, such as brand equity or distribution networks. The following sections will explore these vendors and products along its prices and its contributing factors and highlight key opportunity areas for improvement. An overview page from the Iowa Liquor Sales dashboard is displayed below if dropping prices and retail price were the ultimate driver of increased share of sales and further visual examples are included throughout the report. The entire interactive dashboard can be accessed here [Interactive Dashboard](https://public.tableau.com/app/profile/nancy.coronel/viz/WhatHappenedtoOurTopVendorUncoveringDeclineInSalesInAThrivingIowaLiquorMarket-NancyCoronel/Dashboard1.)
 
-<img width="1193" height="260" alt="best and worst vendor" src="https://github.com/user-attachments/assets/b3f85b24-a89a-4ee6-8685-257d09ca8dda" />
+<img width="1082" height="376" alt="top and worst sales share" src="https://github.com/user-attachments/assets/f9c6af36-1a92-4dba-ad75-4001aef15990" />
 
-<img width="857" height="403" alt="Iowa liquor" src="https://github.com/user-attachments/assets/47b50560-334e-4651-a172-227bb626d3cc" />
+<img width="863" height="385" alt="should price be adjusted" src="https://github.com/user-attachments/assets/5c404240-7578-4cba-a010-cb2ed67d1593" />
 
 # Insights Deep Dive
 ### Sales Share Performance
@@ -70,7 +70,7 @@ After identifying that Wilson Daniels Ltd experienced the largest decline in tot
       - William Grant And Sons Inc has high premium price sitting at $97 yet saw 0.16 pts increase in sales share.
 6. Decanters, Wilson Daniels carries higher end products that average price per liter to $46.03 compared to Decanters, Sazerac Co Inc $8.25.
 
-<img width="819" height="345" alt="price change" src="https://github.com/user-attachments/assets/e1f426bc-d197-498d-8540-34965ea4c6a3" />
+<img width="897" height="392" alt="striaght rye whiskies" src="https://github.com/user-attachments/assets/9c606f57-5021-4acb-8d7e-d919b3d15c7f" />
 
 # Recommendations:
 Based on the uncovered insights, here are actionable points that the state of Iowa can take away from the analysis.
