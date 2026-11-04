@@ -30,8 +30,6 @@ After identifying that Wilson Daniels Ltd experienced the largest decline in tot
 
 <img width="1082" height="376" alt="top and worst sales share" src="https://github.com/user-attachments/assets/f9c6af36-1a92-4dba-ad75-4001aef15990" />
 
-<img width="863" height="385" alt="should price be adjusted" src="https://github.com/user-attachments/assets/5c404240-7578-4cba-a010-cb2ed67d1593" />
-
 # Insights Deep Dive
 ### Sales Share Performance
 1. Worst Performing Vendors.
@@ -69,6 +67,8 @@ After identifying that Wilson Daniels Ltd experienced the largest decline in tot
    - Wilson Daniels Straight Rye Whiskies isn't priced above competitors sitting at $36 so price likely doesn't explain its share loss compared to Sazerac Co Inc who is similar price at $37 yet saw the largest sales share increase. 
       - William Grant And Sons Inc has high premium price sitting at $97 yet saw 0.16 pts increase in sales share.
 6. Decanters, Wilson Daniels carries higher end products that average price per liter to $46.03 compared to Decanters, Sazerac Co Inc $8.25.
+
+<img width="863" height="385" alt="should price be adjusted" src="https://github.com/user-attachments/assets/5c404240-7578-4cba-a010-cb2ed67d1593" />
 
 <img width="897" height="392" alt="striaght rye whiskies" src="https://github.com/user-attachments/assets/9c606f57-5021-4acb-8d7e-d919b3d15c7f" />
 
