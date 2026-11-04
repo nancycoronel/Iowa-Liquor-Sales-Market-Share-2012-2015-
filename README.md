@@ -66,13 +66,16 @@ After identifying that Wilson Daniels Ltd experienced the largest decline in tot
    - Volume increased 0.75% and rose in price change ($2.62) bringing its price per liter to $37.15 and saw an increase in share (0.84 pts). This suggests Sazerac may have pricing power in Straight Rye Whiskies, as sales share and volume increased alongside a price increase.
 5. Wilson Daniels Ltd. | Straight Rye Whiskies underperformed.
    - Saw the worst drop in sales share (-15.74 pts) and a major drop in volume (-16.33%) with an average increase of $1.06 in price (bringing its price per liter to $36.19), suggesting raising the price to a considerably high end product coincided with a large volume loss.
-   - The price increase to already higher end items coincided with declines in volume and sales share, but further investigation is needed to identify other contributing factors.
+   - Wilson Daniels Straight Rye Whiskies isn't priced above competitors sitting at $36 so price likely doesn't explain its share loss compared to Sazerac Co Inc who is similar price at $37 yet saw the largest sales share increase. 
+      - William Grant And Sons Inc has high premium price sitting at $97 yet saw 0.16 pts increase in sales share.
 6. Decanters, Wilson Daniels carries higher end products that average price per liter to $46.03 compared to Decanters, Sazerac Co Inc $8.25.
+
+<img width="819" height="345" alt="price change" src="https://github.com/user-attachments/assets/e1f426bc-d197-498d-8540-34965ea4c6a3" />
 
 # Recommendations:
 Based on the uncovered insights, here are actionable points that the state of Iowa can take away from the analysis.
 
-1. Investigate Wilson Daniels’ Straight Rye before changing price again. This single category drives the vendor’s largest decline. Check distribution losses, shelf space, and competitor promotions.
+1. Don’t change Wilson Daniels’ price yet. Find out why Straight Rye is losing sales, since price isn’t the cause.
 2. Don’t use price cuts to fix Wilson Daniels Decanters & Specialty Packages. A ~$6 cut didn’t bring volume back, so look at placement, seasonality, or whether the items were delisted.
 4. Diversify Wilson Daniels beyond Straight Rye. Misc Imported Cordials & Liqueurs grew despite a $1.74 price increase to $34.41, which suggests room to build product lines that are less price sensitive.
 5. Sazerac: keep the premium pricing on Straight Rye:  It’s gaining share, but keep a continuous eye on volume so the trade-off does not risk volume.
