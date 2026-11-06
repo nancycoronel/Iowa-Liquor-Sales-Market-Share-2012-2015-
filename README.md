@@ -75,11 +75,11 @@ After identifying that Wilson Daniels Ltd experienced the largest decline in tot
 # Recommendations:
 Based on the uncovered insights, here are actionable points that the state of Iowa can take away from the analysis.
 
-1. Don’t change Wilson Daniels’ price yet. Find out why Straight Rye is losing sales, since price isn’t the cause.
-2. Don’t use price cuts to fix Wilson Daniels Decanters & Specialty Packages. A ~$6 cut didn’t bring volume back, so look at placement, seasonality, or whether the items were delisted.
-4. Diversify Wilson Daniels beyond Straight Rye. Misc Imported Cordials & Liqueurs grew despite a $1.74 price increase to $34.41, which suggests room to build product lines that are less price sensitive.
-5. Sazerac: keep the premium pricing on Straight Rye:  It’s gaining share, but keep a continuous eye on volume so the trade-off does not risk volume.
-6. Sazerac: confirm Whiskey Liqueur growth is profitable.  Share rose 31.5 pts on a $0.10 price increase, so check margins.
+1. Wilson Daniels should investigate whether product availability, distribution coverage, or consumer demand contributed to its declining sales share before making further price reductions.
+2. Evaluate pricing competitiveness within individual product categories and consider targeted adjustments rather than broad price reductions across the portfolio.
+3. Use Sazerac's performance, particularly in Straight Rye Whiskies, to identify competitive advantages and opportunities for Wilson Daniels to improve its market position.
+4. Review categories experiencing declining sales and volume share, particularly higher-priced categories, to determine whether their pricing and market positioning remain competitive.
+5. Track both sales and volume to distinguish revenue growth from actual volume growth and identify changes in vendor performance.
 
 # Limitations:
 
