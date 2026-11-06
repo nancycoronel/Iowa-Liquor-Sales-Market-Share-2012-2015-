@@ -70,7 +70,7 @@ After identifying that Wilson Daniels Ltd experienced the largest decline in tot
 
 <img width="863" height="385" alt="should price be adjusted" src="https://github.com/user-attachments/assets/5c404240-7578-4cba-a010-cb2ed67d1593" />
 
-<img width="897" height="392" alt="striaght rye whiskies" src="https://github.com/user-attachments/assets/9c606f57-5021-4acb-8d7e-d919b3d15c7f" />
+<img width="885" height="389" alt="straight rye whiskies" src="https://github.com/user-attachments/assets/3ac49375-48ed-46e1-ab37-9bfccf5ce951" />
 
 # Recommendations:
 Based on the uncovered insights, here are actionable points that the state of Iowa can take away from the analysis.
