@@ -14,7 +14,7 @@ The key insights and recommendations focus on the following areas.
 3. Price Change- Analyze which categories had high price changes among vendors to evaluate whether those changes are linked to lower sales share. 
 
 Targeted SQL queries regarding various business questions can be found here [Deep_Analysis](02_Deep_Analysis.sql)
-An interactive Tableau dashboard used to report and explore closure trends can be found here [Interactive Dashboard](https://public.tableau.com/app/profile/nancy.coronel/viz/WhatHappenedtoOurTopVendorUncoveringDeclineInSalesInAThrivingIowaLiquorMarket-NancyCoronel/Dashboard1.)
+An interactive Tableau dashboard used to report and explore closure trends can be found here [Interactive Dashboard](https://public.tableau.com/app/profile/nancy.coronel/viz/IowaLiquorSalesMarketShare-2012-2015/View)
 
 # Data Structure & Initial Checks Dataset Structure and ERD (Entity Relationship Diagram).
 
